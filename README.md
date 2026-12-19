@@ -59,7 +59,7 @@ Ich baue Apps, die einfach funktionieren: **ohne Werbung, ohne Konto, ohne Track
 
 ### Statistik
 
-<img src="https://github-stats-extended.vercel.app/api?username=AlphaMiro9&show_icons=true&locale=de&hide_rank=true&bg_color=08060e&title_color=ff4fb4&icon_color=a06bff&text_color=e6e1f0&border_color=3a2f55" alt="GitHub-Statistik von AlphaMiro9">
+<img src="https://github-stats-extended.vercel.app/api?username=AlphaMiro9&show_icons=true&locale=de&hide_rank=true&disable_animations=true&bg_color=08060e&title_color=ff4fb4&icon_color=a06bff&text_color=e6e1f0&border_color=3a2f55" alt="GitHub-Statistik von AlphaMiro9">
 
 ### Schau vorbei
 
